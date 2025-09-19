@@ -13,6 +13,24 @@
   --color-accent: #46a0d8;
   --color-transparente: #46A0D850;
 
+  --color-tech-blue: hsl(217 91% 60%);  
+  --color-tech-purple: hsl(262 83% 58%);
+  --color-tech-green: hsl(142 76% 36%);
+  --color-tech-cyan: hsl(191 91% 55%);
+  --color-neon-glow: hsl(142 76% 36%);
+
+  --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(262 83% 58%));
+  --gradient-secondary: linear-gradient(135deg, hsl(262 83% 58%), hsl(142 76% 36%));
+  --gradient-accent: linear-gradient(135deg, hsl(191 91% 55%), hsl(217 91% 60%));
+  --gradient-hero: linear-gradient(135deg, hsl(210 40% 2%) 0%, hsl(220 30% 5%) 50%, hsl(230 25% 8%) 100%);
+
+  --shadow-glow: 0 0 20px hsl(217 91% 60% / 0.3);
+  --shadow-neon: 0 0 30px hsl(142 76% 36% / 0.4);
+  --shadow-card: 0 8px 32px hsl(220 30% 5% / 0.12);
+
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
   --font-inter: "Inter", sans-serif;
   --font-roboto: "Roboto", sans-serif;
   --font-nunito: "Nunito", sans-serif;
