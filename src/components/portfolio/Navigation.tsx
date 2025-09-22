@@ -64,7 +64,7 @@ export function Navigation() {
 
   return (
     <nav className="bg-background/80 border-border/50 fixed top-0 right-0 left-0 z-50 border-b backdrop-blur-lg">
-      <div className="container mx-auto px-6">
+      <div className="mx-auto px-6">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-2">

@@ -85,7 +85,7 @@ const Index = () => {
 
       {/* Footer */}
       <footer className="bg-card border-border/50 border-t py-8">
-        <div className="container mx-auto px-6 text-center">
+        <div className="mx-auto px-6 text-center">
           <p className="text-muted-foreground">© 2025 Jackson Silva.</p>
         </div>
       </footer>
