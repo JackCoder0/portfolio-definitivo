@@ -2,6 +2,7 @@ import { BookOpen, Coffee, Download, Gamepad2, Mail, Music } from 'lucide-react'
 
 import Avatar2D from '@/assets/avatar2d.svg'
 
+import { SectionAnimation } from '../section-animation'
 import { Button } from '../ui/button'
 import { Card } from '../ui/card'
 
@@ -32,31 +33,14 @@ export function HomeSection() {
   ]
 
   return (
-    <section className="relative flex min-h-screen items-center justify-center overflow-hidden">
-      {/* Bloco de saudação e título */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="border-tech-blue/30 animate-float absolute top-20 left-10 h-20 w-20 rotate-45 border-2"></div>
-        <div
-          className="border-tech-purple/30 animate-float absolute top-40 right-20 h-16 w-16 rotate-12 border-2"
-          style={{ animationDelay: '1s' }}
-        ></div>
-        <div
-          className="border-tech-green/30 animate-float absolute bottom-32 left-20 h-12 w-12 rotate-45 border-2"
-          style={{ animationDelay: '2s' }}
-        ></div>
-        <div
-          className="border-tech-cyan/30 animate-float absolute right-32 bottom-20 h-24 w-24 rotate-12 border-2"
-          style={{ animationDelay: '0.5s' }}
-        ></div>
-      </div>
-
-      <div className="relative z-10 mx-auto px-6">
+    <SectionAnimation>
+      <div className="mx-auto px-6 pt-24 pb-12 md:pt-32 md:pb-20 lg:pt-40">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           {/* Left side - Main content */}
           <div className="animate-slide-in-left space-y-8 text-center lg:text-left">
             {/* Avatar */}
             <div className="flex justify-center lg:justify-start">
-              <div className="neon-glow animate-pulse-glow h-32 w-32 overflow-hidden rounded-full">
+              <div className="neon-glow animate-pulse-glow h-45 w-45 overflow-hidden rounded-full">
                 <img
                   src={Avatar2D}
                   alt="Jackson Silva"
@@ -67,17 +51,15 @@ export function HomeSection() {
 
             {/* Name and title */}
             <div className="space-y-4">
-              <h1 className="text-5xl font-bold tracking-tight lg:text-7xl">
-                <span className="gradient-text">JACKSON</span>
-                <br />
-                <span className="gradient-text-secondary">SILVA</span>
+              <h1 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
+                <span className="gradient-text">JACKSON SILVA</span>
               </h1>
 
               <div className="space-y-2">
-                <p className="text-muted-foreground text-xl font-medium lg:text-2xl">
+                <p className="text-muted-foreground text-lg font-medium sm:text-xl lg:text-2xl">
                   Desenvolvedor Web e Desenvolvedor Front-End
                 </p>
-                <p className="text-tech-cyan flex items-center justify-center gap-2 text-lg lg:justify-start">
+                <p className="text-tech-cyan flex items-center justify-center gap-2 text-base lg:justify-start lg:text-lg">
                   <span className="bg-tech-green h-2 w-2 animate-pulse rounded-full"></span>
                   Atualmente trabalhando na XP Inc.
                 </p>
@@ -132,50 +114,6 @@ export function HomeSection() {
           </div>
         </div>
       </div>
-
-      {/* <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
-        <TitleContainer iconName="Hand" text="Saudações!" />
-        <div>
-          <h1 className="m-4 text-3xl sm:text-4xl">JACKSON SILVA</h1>
-          <div className="text-accent text-2xl sm:text-3xl">
-            <p>Desenvolvedor Web</p>
-            <p className="text-foreground">e</p>
-            <p>Desenvolvedor Front-End</p>
-          </div>
-        </div>
-      </div> */}
-
-      {/* <div className="flex w-full flex-col items-center gap-4">
-        <img
-          // className="w-48 sm:w-64 md:w-[20rem] lg:w-[25rem]"
-          className="w-96"
-          src={Avatar2D}
-          alt="Avatar estilizado de Jackson Silva"
-        />
-        <aside
-          className="bg-tertiary font-fira mt-[-1rem] flex items-center gap-2 rounded-md p-2 text-center text-sm font-medium sm:text-base"
-          aria-label="Status profissional atual"
-        >
-          <div className="bg-accent h-6 w-6 rounded-full" aria-hidden="true" />
-          <div>
-            <p>Atualmente trabalhando na</p>
-            <p className="text-accent">Prefeitura de Santo André</p>
-          </div>
-        </aside>
-      </div> */}
-
-      {/* <div className="bg-tertiary flex w-full max-w-md flex-col gap-10 rounded-2xl px-4 py-8 sm:max-w-lg sm:px-6 sm:py-10 md:max-w-md lg:max-w-lg xl:max-w-xl">
-         <ul className="flex flex-col gap-4">
-          {destaqueLista.map(({ num, text }) => (
-            <li key={text} className="flex items-center gap-4 font-medium">
-              <span className="font-ibm text-accent text-3xl sm:text-4xl">
-                {num}
-              </span>
-              <p className="font-fira text-left text-sm sm:text-base">{text}</p>
-            </li>
-          ))}
-        </ul> 
-      </div> */}
-    </section>
+    </SectionAnimation>
   )
 }
