@@ -1,3 +1,4 @@
+import clsx from 'clsx'
 import { BookOpen, Coffee, Download, Gamepad2, Mail, Music } from 'lucide-react'
 
 import Avatar2D from '@/assets/avatar2d.svg'
@@ -32,6 +33,13 @@ export function HomeSection() {
     },
   ]
 
+  const colorClasses: Record<string, string> = {
+    'tech-purple': 'bg-tech-purple/10 text-tech-purple',
+    'tech-blue': 'bg-tech-blue/10 text-tech-blue',
+    'tech-green': 'bg-tech-green/10 text-tech-green',
+    'tech-cyan': 'bg-tech-cyan/10 text-tech-cyan',
+  }
+
   return (
     <SectionAnimation>
       <div className="mx-auto px-6 pt-24 pb-12 md:pt-32 md:pb-20 lg:pt-40">
@@ -52,15 +60,15 @@ export function HomeSection() {
             {/* Name and title */}
             <div className="space-y-4">
               <h1 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
-                <span className="gradient-text">JACKSON SILVA</span>
+                <span className="text-primary">JACKSON SILVA</span>
               </h1>
 
               <div className="space-y-2">
                 <p className="text-muted-foreground text-lg font-medium sm:text-xl lg:text-2xl">
                   Desenvolvedor Web e Desenvolvedor Front-End
                 </p>
-                <p className="text-tech-cyan flex items-center justify-center gap-2 text-base lg:justify-start lg:text-lg">
-                  <span className="bg-tech-green h-2 w-2 animate-pulse rounded-full"></span>
+                <p className="flex items-center justify-center gap-2 text-base lg:justify-start lg:text-lg">
+                  <span className="bg-primary h-2 w-2 animate-pulse rounded-full"></span>
                   Atualmente trabalhando na XP Inc.
                 </p>
               </div>
@@ -68,17 +76,15 @@ export function HomeSection() {
 
             {/* CTA Buttons */}
             <div className="flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
-              <Button
-                size="lg"
-                className="neon-glow from-tech-blue to-tech-purple hover:from-tech-purple hover:to-tech-green bg-gradient-to-r font-semibold text-white"
-              >
+              <Button size="lg">
                 <Mail className="mr-2 h-5 w-5" />
                 Enviar mensagem
               </Button>
+
               <Button
                 variant="outline"
                 size="lg"
-                className="hover-glow border-tech-cyan text-tech-cyan hover:bg-tech-cyan/10"
+                className="border-muted-foreground"
               >
                 <Download className="mr-2 h-5 w-5" />
                 Baixar CV
@@ -88,7 +94,7 @@ export function HomeSection() {
 
           {/* Right side - Interactive highlights */}
           <div className="animate-slide-in-right space-y-6">
-            <h3 className="gradient-text mb-8 text-center text-2xl font-bold">
+            <h3 className="text-primary mb-8 text-center text-2xl font-bold">
               Destaques Pessoais
             </h3>
             <div className="grid gap-4">
@@ -100,7 +106,10 @@ export function HomeSection() {
                 >
                   <div className="flex items-center gap-4">
                     <div
-                      className={`rounded-xl p-3 bg-${highlight.color}/10 text-${highlight.color} transition-transform duration-300 group-hover:scale-110`}
+                      className={clsx(
+                        'rounded-xl p-3 transition-transform duration-300 group-hover:scale-110',
+                        colorClasses[highlight.color],
+                      )}
                     >
                       <highlight.icon className="h-6 w-6" />
                     </div>
