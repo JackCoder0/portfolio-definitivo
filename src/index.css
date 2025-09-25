@@ -270,22 +270,16 @@
 }
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-
   html {
     @apply scroll-smooth;
   }
 
   body {
-    @apply font-bold font-nunito text-foreground;
-    /* letter-spacing: var(--tracking-normal); */
+    @apply font-nunito text-foreground;
   }
 }
 
 @layer components {
-
   .gradient-text {
     background: var(--gradient-primary);
     background-clip: text;

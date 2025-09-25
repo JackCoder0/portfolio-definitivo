@@ -42,7 +42,7 @@ export function HomeSection() {
 
   return (
     <SectionAnimation>
-      <div className="mx-auto px-6 pt-24 pb-12 md:pt-32 md:pb-20 lg:pt-40">
+      <div className="relative z-10 mx-auto px-6 pt-24 pb-12 md:pt-32 md:pb-20 lg:pt-40">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           {/* Left side - Main content */}
           <div className="animate-slide-in-left space-y-8 text-center lg:text-left">
@@ -80,12 +80,7 @@ export function HomeSection() {
                 <Mail className="mr-2 h-5 w-5" />
                 Enviar mensagem
               </Button>
-
-              <Button
-                variant="outline"
-                size="lg"
-                className="border-muted-foreground"
-              >
+              <Button variant="outline" size="lg">
                 <Download className="mr-2 h-5 w-5" />
                 Baixar CV
               </Button>
@@ -113,7 +108,7 @@ export function HomeSection() {
                     >
                       <highlight.icon className="h-6 w-6" />
                     </div>
-                    <p className="text-foreground group-hover:text-tech-blue font-medium transition-colors duration-300">
+                    <p className="text-foreground transition-colors duration-300 group-hover:font-medium">
                       {highlight.text}
                     </p>
                   </div>
